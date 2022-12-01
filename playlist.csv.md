@@ -4,7 +4,7 @@
 | Order	      | True        | Number, must have leading 000's |
 | Source	  | False       | Include because it helps creator when building the csv |
 | Type	      | True        | Film / Show, as determined by Plex|
-| Canon	      | True        | These are the categories the end user will be asked if they want to include |
+| Category    | True        | These are the categories the end user will be asked if they want to include |
 | LiveAction  | True        | True / False |
 | YearMade	  | True        | Year the movie or episode was release |
 | PlexTitle	  | True        | Title given by Plex |
