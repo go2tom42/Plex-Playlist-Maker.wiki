@@ -10,7 +10,7 @@ What the script does
 
 5] Loads the playlist.csv file  
 
-6] either drops items based on #1 or moves on the #7  
+6] Either drops items based on #1 or moves on the #7  
 
 7] Using the csv file it searches the results from #4 to get PlexIDs for titles on csv  
 
@@ -18,7 +18,7 @@ What the script does
 
 9] Combs through PlexIDs.csv, dividing titles by groups defined using the "Category" header  
 
-10] Asks if you want to include a Category and shows a list of Shows & Films for each Category  
+10] Asks if you want to include a Category and shows a list of Shows & Films for each Category (if only 1 Category, no question)
 
 11] Takes results from #10 and creates a playlist with the PlexIDs on your Plex Server  
 
