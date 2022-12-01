@@ -1,3 +1,5 @@
+What the script does
+
 1] Asks if you only want live action  
 
 2] Asks what type of play list (All in one, 50, or 100)  
