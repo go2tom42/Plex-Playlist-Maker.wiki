@@ -12,7 +12,7 @@ What the script does
 
 6] either drops items based on #1 or moves on the #7  
 
-7] Using the csv life it searches the results from #4 to get PlexIDs for titles on csv  
+7] Using the csv file it searches the results from #4 to get PlexIDs for titles on csv  
 
 8] Saves the csv with PlexIDs included as PlexIDs.csv  
 
